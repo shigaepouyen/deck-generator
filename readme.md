@@ -1,3 +1,5 @@
+![Status: Stable](https://img.shields.io/badge/status-Stable-brightgreen)
+
 # Deck Generator ✨
 
 Une application web simple pour générer des planches de cartes prêtes à imprimer à partir d'un fichier de données CSV et de templates HTML/CSS.
