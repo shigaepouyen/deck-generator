@@ -154,5 +154,5 @@ Ouvrez votre navigateur et allez à l'adresse **http://localhost:8000**.
 
 ## Licence 📜
 
-Projet open source librement modifiable et redistribuable.  
+Projet open source librement modifiable et redistribuable, sous [licence MIT](LICENSE).  
 Créé pour les créateurs, game designers et imprimeurs indépendants souhaitant prototyper ou produire leurs propres cartes sans dépendances complexes.
